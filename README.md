@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://i.ibb.co/QvFHWktQ/Nevera-Insuirance.jpg" alt="Nevera Court — FiveM DOJ / Court System" width="100%">
-
 # NEVERA Insurance
 
 Insurance offices, policies and claims for FiveM. By FeniX - NEVERA DEVELOPMENT.
@@ -341,4 +337,3 @@ set nevera_insurance_versioncheck 0
 
 Discord: https://discord.gg/MUw2uR5MZ6
 Documentation: https://nevera-hard-rp.com/Nevera-Docs
-
